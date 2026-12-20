@@ -1,0 +1,47 @@
+{
+  "name": "veycall-react-native",
+  "version": "0.1.0",
+  "description": "Talk and chat with your VeyCall AI agent inside a React Native app.",
+  "license": "MIT",
+  "author": "VeyCall <support@veycall.com>",
+  "homepage": "https://veycall.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veycallai/veycall-react-native.git"
+  },
+  "bugs": "https://github.com/veycallai/veycall-react-native/issues",
+  "keywords": [
+    "react-native",
+    "ai-agent",
+    "voice",
+    "chat",
+    "veycall"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.76",
+    "react-native-audio-api": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1",
+    "react-native": "^0.89.1",
+    "react-native-audio-api": "^1.0.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
